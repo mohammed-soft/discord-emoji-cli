@@ -1,7 +1,7 @@
 ﻿# ============================================================
-# [إعداد سريع | Quick Setup]
-# - DISCORD_BOT_TOKEN : توكن بوت Discord (متغير بيئة أو إدخال تفاعلي)
-# - DISCORD_GUILD_ID  : معرّف السيرفر المراد سحب إيموجياته
+# [Quick Setup]
+# - DISCORD_BOT_TOKEN : Discord Bot Token (env var or interactive prompt)
+# - DISCORD_GUILD_ID  : Target Discord Server ID (env var or interactive prompt)
 # ============================================================
 
 import os
@@ -12,7 +12,7 @@ from pathlib import Path
 
 import requests
 
-GUILD_ID = os.getenv("DISCORD_GUILD_ID", "").strip() or input("أدخل معرّف السيرفر (DISCORD_GUILD_ID): ").strip()
+GUILD_ID = os.getenv("DISCORD_GUILD_ID", "").strip() or input("Enter your Discord Server ID (DISCORD_GUILD_ID): ").strip()
 
 MAX_RETRIES = 5
 REQUEST_TIMEOUT = 30
